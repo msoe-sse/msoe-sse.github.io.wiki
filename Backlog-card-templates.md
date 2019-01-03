@@ -2,69 +2,50 @@ To ensure that developer members of all skill levels can participate, please use
 
 # Bug Report
 
----------Stakeholders fill this section out---------
-
-## <Title>
-
-## Stakeholder Contact
+## Stakeholders fill out the following
+### &lt;Title&gt;
+### Stakeholder Contact:
 Name: <> \
-Contact: <Use the best contact for you>
+Contact: &lt;Use the best contact for you&gt;
+### Problem Statement: 
+&lt;Describe the issue&gt;
+### How to Replicate Issue:
+ &lt;Describe how you found the issue&gt;
+### Priority: [1..5] 
+&lt;Use good judgement and speak to other stakeholders if unsure. Note that a level of 1 indicates a breaking issue, while a level of 5 is considered a minor bug&gt;
 
-## Problem Statement: 
-<Describe the issue>
+## For the development team
 
-## How to Replicate Issue:
-<Describe how you found the issue>
-
-## Priority: [1..5]
-(Use good judgement, speak to other stakeholders if unsure. 1 is breaking issue, 5 is a minor bug)
-
----------For the development team---------
-
-## Implementation Approach
-<Describe the most appropriate course of implementation>
-
-## Risk Assessment
-<Describe the nature of risk involved and the methods used to mitigate>
-
----------Both Stakeholders and development team must participate to move the ticket to Ready for Work---------
-
-## Acceptance Criteria
-<Describe what needs to happen in order to consider the bug resolved.>
-
-
-# Feature Request
-
----------Stakeholders fill this section out---------
-
+### Implementation Approach:
+&lt;Describe the most appropriate course of implementation.&gt;
+### Risk Assessment:
+&lt;Indicate the nature of risk involved and the methods used to mitigate.&gt;
+## Stakeholders and development team must work in conjunction to fill out this section before the ticket can be moved to `Ready for Work`
+### Acceptance Criteria:
+&lt;Describe what needs to happen in order to consider the bug resolved.&gt;
+<br />
+<br />
+<br />
+# Feature Request:
+## Stakeholders address the below section:
 ## <Title>
-
-## Stakeholder Contact
-Name: <>
-Contact: <Use the best contact for you>
-
-## Stakeholder need: 
-<Describe the reasoning behind request>
-
-## Description of functionality/Use Case:
-<Describe how the new feature should function, the more detail the better.>
-
-## Priority: [1..5]
-(Use good judgement, speak to other stakeholders if unsure. 1 is highest priority, 5 is lowest priority)
-
----------For the development team---------
-
-## Implementation Approach
-<Describe the most appropriate course of implementation>
-
-## Risk Assessment
-<Describe the nature of risk involved and the methods used to mitigate>
-
----------Both Stakeholders and development team must participate to move the ticket to Ready for Work---------
-
-## Wireframing/Visual Example (Optional, dependent on feature request)
-<This section can include images, samples of the outcome, etc.  Images can be add by using `![Alternate Text](Link to Image)>
-
-## Acceptance Criteria
-<Describe what needs to happen in order to consider the new feature complete.>
+### Stakeholder Contact:
+Name: <> \
+Contact: &lt;Use the best contact for you&gt;
+### Stakeholder need: 
+&lt;Describe the reasoning behind request&gt;
+### Description of functionality/Use Case:
+&lt;Describe how the new feature should function, the more detail the better.&gt;
+### Priority: [1..5]
+&lt;Use good judgement, and speak to other stakeholders if unsure. Note that a level of 1 indicates a breaking issue, while a level of 5 is considered a minor bug.&gt;
+## For the development team:
+### Implementation Approach:
+&lt;Describe the most appropriate course of implementation&gt;
+### Risk Assessment:
+&lt;Indicate the nature of risk involved and the methods used to mitigate&gt;
+## Stakeholders and development team must work in conjunction to fill out this section before the ticket can be moved to `Ready for Work`
+### Wireframing/Visual Example (Optional, dependent on feature request):
+&lt;This section can include images, samples of the outcome, etc. Images can be add by using `![Alternate Text](Link to Image)&gt;
+### Acceptance Criteria:
+&lt;Describe what needs to happen in order to consider the new feature complete.&gt;
 
