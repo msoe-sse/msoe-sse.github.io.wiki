@@ -62,7 +62,7 @@ Contact: &lt;Use the best contact for you&gt;
 &lt;Indicate the nature of risk involved and the methods used to mitigate&gt;
 
 #### `Stakeholders and development team joint section:`
-Both stakeholders and dev team must work in conjunction to fill out this section before the ticket can be moved to `Ready for Work`.
+Both stakeholders and dev team must work in conjunction to fill out this section before the card can be moved to `Ready for Work`.
 
 #### Wireframing/Visual Example (Optional, dependent on feature request):
 &lt;This section can include images, samples of the outcome, etc. Images can be add by using `![Alternate Text](Link to Image)&gt;
