@@ -12,12 +12,12 @@ The SSE points leaderboard was implemented using a web service written in Python
 ### JSON Schema
 ```json
 {
-    “meetings”: <Array of Strings>
-    “Students”: [
+    “meetings”: ["Event 1", "Event 2"],
+    “students”: [
         {
-            “Name”: <string>,
-            “pointBreakdown”: <Array of Number>,
-            “pointTotal”: Number
+            “name”: "Student Name",
+            “pointBreakdown”: [1, 2],
+            “pointTotal”: 3
         }
     ]
 }
