@@ -6,6 +6,12 @@ As an SSE member  I would like to be able to see my attendance totals for the qu
 ### Architecture
 The SSE points leaderboard was implemented using a web service written in Python using an extension of the Flask framework Flask-RESTful. The web service parses the SSE attendance sheet located in Google Sheets into JSON and when called from the website that JSON is used in displaying the leaderboard of SSE points on the points webpage. 
 
+The Python web serivce is then deployed to the cloud service Heroku. We have two deployment tiers in Heroku, staging and production. The staging app is named user-ranking-endpoint-staging and it's released once there is a commit to master. Once the service has been tested on staging the webmaster then will promote the staging app to production. The production app is named user-ranking-endpoint-production.
+
+The endpoint can be accessed from the URLs below
+ - Staging: https://user-ranking-endpoint-staging.herokuapp.com
+ - Production: https://user-ranking-endpoint-production.herokuapp.com
+
 ### UI Layout
 [[img/points_leaderboard_ui.png]]
 
